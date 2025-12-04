@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table 1: Comparative Study on Motherboards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            overflow-y: auto; 
+            height: auto;
+            background-image: 
+                linear-gradient(to bottom, rgba(96, 141, 100, 0.9), rgba(196, 78, 66, 0.9)),
+                url('bg.png');
+            background-attachment: fixed;
+        }
+        main {
+            height: auto;
+            margin-top: 100px;
+            margin-bottom: 60px;
+            padding-bottom: 50px;
+        }
+        .content-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: rgba(28, 0, 1, 0.7);
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid var(--earth-orange);
+            color: #fff;
+        }
+        .back-link {
+            position: absolute;
+            top: 25px;
+            right: 50px;
+            color: var(--sun-yellow);
+            font-family: 'Gochi Hand', cursive;
+            font-size: 1.5rem;
+            text-decoration: none;
+            z-index: 200;
+            text-shadow: 2px 2px 0px var(--clay-red);
+        }
+        .back-link:hover { text-decoration: underline; color: #fff; }
+        
+        h1 { color: var(--sun-yellow); text-shadow: 3px 3px 0px var(--clay-red); }
+        h2 {
+            font-family: 'Gochi Hand', cursive;
+            color: var(--tangerine);
+            margin-top: 30px;
+            font-size: 2rem;
+            text-shadow: 2px 2px 0px var(--shadow-black);
+        }
+        
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background-color: rgba(255,255,255,0.1);
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+            font-size: 0.95rem;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: var(--earth-orange);
+            color: var(--sun-yellow);
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1rem;
+            white-space: nowrap;
+        }
+        
+        .citation { font-size: 0.8rem; color: #ccc; list-style-type: none; padding-left: 0; }
+        .citation li { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">rina's <br><span>port-folio</span></div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <h1 class="title-text center-title">Comparative Study on Different Motherboards</h1>
+            
+            <h2>Introduction</h2>
+            <p class="body-text">
+                A motherboard is the primary circuit board of a computer that connects and allows communication among critical components such as the CPU, memory, storage devices, and expansion cards. It serves as both a physical foundation and an electrical hub, distributing power and coordinating data flow across the system. The motherboard also contains the chipset and BIOS or UEFI firmware, which control hardware initialization and system startup.
+            </p>
+            <p class="body-text">
+                Additionally, it comes in different form factors—such as ATX, Micro-ATX, and Mini-ITX—that define its size, port arrangement, and compatibility with computer cases. Overall, the motherboard is essential for enabling hardware components to function together efficiently and reliably within a computer system.
+            </p>
+
+            <h2>Discussion</h2>
+            <p class="body-text">
+                Motherboards differ mainly in their form factor, which determines their size, mounting layout, and compatibility with computer cases. Early models like the AT motherboard were large and have become obsolete, replaced by the ATX standard introduced by Intel in 1995 for improved power efficiency and standardized layouts.
+            </p>
+            <p class="body-text">
+                Smaller designs such as Micro-ATX and Mini-ITX provide compact options for budget or space-saving systems, while the Extended-ATX (E-ATX) form is used in high-performance workstations that require additional slots and power delivery phases. Each form factor serves a specific purpose—balancing expandability, performance, and case size depending on the user’s needs.
+            </p>
+
+            <h2>Comparison Table</h2>
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Form Factor</th>
+                            <th>Build</th>
+                            <th>CPU Slots</th>
+                            <th>Memory Slots</th>
+                            <th>Chipsets</th>
+                            <th>BIOS</th>
+                            <th>PCI Slots</th>
+                            <th>Built-in Features</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>AT Motherboard</strong></td>
+                            <td>Large and bulky</td>
+                            <td>1</td>
+                            <td>2–4</td>
+                            <td>Basic, older Intel/AMD</td>
+                            <td>Legacy BIOS</td>
+                            <td>2–3</td>
+                            <td>Basic I/O ports, no USB</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ATX Motherboard</strong></td>
+                            <td>Standard full-size (12 × 9.6 in)</td>
+                            <td>1</td>
+                            <td>2–4</td>
+                            <td>Modern Intel/AMD</td>
+                            <td>UEFI/Legacy</td>
+                            <td>3–4</td>
+                            <td>USB, audio, LAN, expansion support</td>
+                        </tr>
+                        <tr>
+                            <td><strong>BTX Motherboard</strong></td>
+                            <td>Improved airflow/thermal design</td>
+                            <td>1</td>
+                            <td>2–4</td>
+                            <td>Intel BTX chipset series</td>
+                            <td>UEFI BIOS</td>
+                            <td>4–6</td>
+                            <td>Efficient cooling, front airflow</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Extended-ATX (EATX)</strong></td>
+                            <td>Larger than ATX (12 × 13 in)</td>
+                            <td>1–2</td>
+                            <td>2–8</td>
+                            <td>High-end Intel/AMD</td>
+                            <td>UEFI BIOS</td>
+                            <td>4–6</td>
+                            <td>Dual CPU support, more RAM & GPU slots</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LPX</strong></td>
+                            <td>Slim, used in early desktops</td>
+                            <td>1</td>
+                            <td>2–4</td>
+                            <td>Limited chipsets</td>
+                            <td>UEFI BIOS</td>
+                            <td>1–2</td>
+                            <td>Basic ports, compact layout</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Micro-ATX Motherboard</strong></td>
+                            <td>Smaller than ATX (9.6 × 9.6 in)</td>
+                            <td>1</td>
+                            <td>2–4</td>
+                            <td>Same as ATX</td>
+                            <td>UEFI BIOS</td>
+                            <td>2–4</td>
+                            <td>Budget build, compact PCs</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Mini-ATX Motherboard</strong></td>
+                            <td>Compact (6.7 × 6.7 in)</td>
+                            <td>1</td>
+                            <td>2–3</td>
+                            <td>Low-power chipsets</td>
+                            <td>UEFI BIOS</td>
+                            <td>2–4</td>
+                            <td>Built-in LAN, Wi-Fi, sound</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pico BTX</strong></td>
+                            <td>Smaller BTX version</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>Intel BTX family</td>
+                            <td>UEFI BIOS</td>
+                            <td>3–4</td>
+                            <td>Compact, efficient airflow</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>References</h2>
+            <ul class="citation">
+                <li>BuildComputers.net. (2024). Motherboard form factors.</li>
+                <li>Intel. (2024). ATX motherboard overview and specifications.</li>
+                <li>Overclockers UK. (2023). Motherboard form factors explained—everything you need to know.</li>
+                <li>Wikipedia. (2025). ATX.</li>
+                <li>WIRED. (2023). The WIRED guide to motherboard sizes.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>BSCS - 1</p>
+    </footer>
+
+</body>
+</html>

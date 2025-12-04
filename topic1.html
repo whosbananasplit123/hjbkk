@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 1: Computer Science as a Discipline</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Overrides to allow scrolling on content pages */
+        body {
+            overflow-y: auto; 
+            height: auto;
+            background-image: 
+                linear-gradient(to bottom, rgba(96, 141, 100, 0.9), rgba(196, 78, 66, 0.9)),
+                url('bg.png'); /* Slightly darker overlay for reading text */
+            background-attachment: fixed;
+        }
+        main {
+            height: auto;
+            margin-top: 100px;
+            margin-bottom: 60px;
+            padding-bottom: 50px;
+        }
+        .content-container {
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: rgba(28, 0, 1, 0.7); /* Dark background for readability */
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid var(--earth-orange);
+            color: #fff;
+        }
+        .back-link {
+            position: absolute;
+            top: 25px;
+            right: 50px;
+            color: var(--sun-yellow);
+            font-family: 'Gochi Hand', cursive;
+            font-size: 1.5rem;
+            text-decoration: none;
+            z-index: 200;
+            text-shadow: 2px 2px 0px var(--clay-red);
+        }
+        .back-link:hover { text-decoration: underline; color: #fff; }
+        
+        /* Content specific styling */
+        h1 { color: var(--sun-yellow); text-shadow: 3px 3px 0px var(--clay-red); }
+        h2 {
+            font-family: 'Gochi Hand', cursive;
+            color: var(--tangerine);
+            margin-top: 30px;
+            font-size: 2rem;
+            text-shadow: 2px 2px 0px var(--shadow-black);
+        }
+        h3 {
+            font-family: 'Patrick Hand', cursive;
+            color: var(--sand-pale);
+            font-size: 1.5rem;
+            margin-top: 20px;
+            border-bottom: 1px solid var(--earth-orange);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        ul { margin-left: 20px; margin-bottom: 20px; }
+        li { margin-bottom: 10px; font-family: 'Roboto', sans-serif; line-height: 1.6; }
+        p { font-family: 'Roboto', sans-serif; line-height: 1.6; margin-bottom: 15px; }
+        strong { color: var(--sun-yellow); }
+        .citation { font-size: 0.8rem; color: #ccc; list-style-type: none; padding-left: 0; }
+        .citation li { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">rina's <br><span>port-folio</span></div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <h1 class="title-text center-title">Computer Science as a Discipline</h1>
+            
+            <h2>What is Computer Science?</h2>
+            <ul style="list-style-type: disc;">
+                <li>Computer Science is the study of computation, algorithms, data, and information systems.</li>
+                <li>It investigates how problems can be solved and represented using hardware and software.</li>
+                <li>It combines theory, design, development, and applications.</li>
+                <li>Recognized as an independent discipline since the late 20th century.</li>
+            </ul>
+
+            <h2>Computer Science as a discipline</h2>
+            <p>Computer Science as a discipline is the systematic study of algorithms, data structures, computation, and the principles that underlie the design, implementation, and application of computer systems.</p>
+            <p>It is both a scientific and engineering field, combining theoretical foundations (such as mathematics and logic) with practical methods (such as programming, systems design, and software engineering) to solve problems, process information, and create technologies that impact society.</p>
+
+            <h2>Important Timelines</h2>
+            <ul>
+                <li><strong>1936:</strong> Alan Turing proposes the Turing Machine model of computation.</li>
+                <li><strong>1940s–1950s:</strong> First digital computers (ENIAC, UNIVAC). Foundations of programming languages emerge.</li>
+                <li><strong>1960s:</strong> ARPANET, precursor to the internet, is developed.</li>
+                <li><strong>1970s:</strong> C programming language (Dennis Ritchie); microprocessors introduced.</li>
+                <li><strong>1980s:</strong> Rise of personal computers (IBM PC, Apple Macintosh).</li>
+                <li><strong>1990s:</strong> World Wide Web created by Tim Berners-Lee.</li>
+                <li><strong>2000s:</strong> Growth of mobile computing, cloud computing, and open-source software.</li>
+                <li><strong>2010s–present:</strong> Advances in artificial intelligence, machine learning, quantum computing.</li>
+            </ul>
+
+            <h2>Four Dimensions</h2>
+            <p>These dimensions explain how computing works, how it is applied, and how it affects people and organizations.</p>
+
+            <h3>1. Theory</h3>
+            <ul>
+                <li><strong>Automata:</strong> Abstract models of machines that recognize patterns or languages.</li>
+                <li><strong>Computability:</strong> The study of what problems can or cannot be solved by computers.</li>
+                <li><strong>Complexity:</strong> A measure of the resources (time, memory) needed to solve a problem.</li>
+                <li><strong>Halting Problem:</strong> A famous problem that proves some questions cannot be solved by algorithms.</li>
+                <li><strong>Alan Turing:</strong> Known as the "Father of Computer Science", Introduced the Turing Machine, a theoretical model of computation, Laid foundations of computability and artificial intelligence.</li>
+            </ul>
+
+            <h3>2. System</h3>
+            <ul>
+                <li>Focuses on the design, development, and optimization of hardware and software infrastructures that enable computation.</li>
+                <li>It addresses how resources (memory, processors, networks, storage) are managed to achieve reliability, efficiency, scalability, and security.</li>
+                <li><strong>David A. Patterson:</strong> Pioneered RISC (Reduced Instruction Set Computing) architecture, co-author of Computer Organization and Design.</li>
+            </ul>
+
+            <h3>3. Applications</h3>
+            <ul>
+                <li><strong>Security:</strong> Cybersecurity tools protect users from identity theft and online fraud.</li>
+                <li><strong>Business:</strong> Enterprise resource planning (ERP), digital banking, and e-commerce.</li>
+                <li><strong>Communication:</strong> Social media, email, and instant messaging platforms rely on networking systems.</li>
+                <li><strong>Everyday Life:</strong> Smartphones, search engines, and recommendation systems (Netflix, YouTube).</li>
+                <li><strong>Healthcare:</strong> Data analytics used to predict disease outbreaks, medical imaging powered by AI.</li>
+                <li><strong>Science and Engineering:</strong> Simulations for climate change, aerospace design, and genetics.</li>
+            </ul>
+
+            <h3>4. Human and Society</h3>
+            <ul>
+                <li>Focuses on the interaction between technology, people, and communities. It focuses on how computing affects individuals, organizations, and societies, including issues of usability, accessibility, ethics, privacy, and social responsibility.</li>
+                <li>This dimension ensures that computing advances serve human needs while addressing their broader impact.</li>
+                <li><strong>Shneiderman, Ben:</strong> Pioneer of Human-Computer Interaction; emphasized usability principles.</li>
+            </ul>
+
+            <h2>The Five Computing Majors</h2>
+            
+            <h3>Computer Science</h3>
+            <p>Is the study of computation, algorithms, and information systems. It examines how problems can be represented, solved, and implemented through hardware and software. The discipline combines theoretical foundations (mathematics, logic, algorithms) with practical applications (software systems, artificial intelligence, cybersecurity, data science, and human-computer interaction).</p>
+
+            <h3>Computer Engineering</h3>
+            <p>Integrates computer science and electrical engineering to design, develop, and optimize computer hardware, embedded systems, and integrated hardware–software solutions. It focuses on the physical components of computing systems, how they interact with software, and how to build efficient, reliable, and scalable digital devices.</p>
+
+            <h3>Information Systems</h3>
+            <p>Focuses on the integration of technology, people, and processes to collect, process, store, and distribute information in organizations. It emphasizes how technology can support business operations, decision-making, and strategic goals. It bridges the gap between business management and information technology, making it vital in areas such as enterprise systems, databases, and decision support systems.</p>
+
+            <h3>Information Technology</h3>
+            <p>Focuses on the application, implementation, and management of computing systems to meet the needs of organizations and individuals. It emphasizes the use of hardware, software, networks, and databases to ensure that information systems are operational, secure, reliable, and efficient.</p>
+
+            <h3>Software Engineering</h3>
+            <p>Is the systematic application of engineering principles to the design, development, testing, deployment, and maintenance of software systems. It emphasizes creating reliable, efficient, scalable, and maintainable software by following structured methods, models, and processes. It bridges the gap between theory (computer science) and practice (industry needs) by applying project management, quality assurance, and lifecycle methodologies to large-scale, complex software projects.</p>
+
+            <h2>Comparison between the 5 majors</h2>
+            <ul>
+                <li><strong>CS:</strong> Focus on theory and software foundations.</li>
+                <li><strong>CE:</strong> Hardware + software integration.</li>
+                <li><strong>IS:</strong> Business and organizational applications.</li>
+                <li><strong>IT:</strong> Applied management, networking, security.</li>
+                <li><strong>SE:</strong> Systematic software development.</li>
+                <li><strong>Similarity:</strong> All share computing fundamentals (programming, data, systems).</li>
+            </ul>
+
+            <h2>Analysis and Reflection</h2>
+            <p>One of the first things I learned when researching these topics was the four main areas computer science as a discipline is defined by, these being: theory, systems, applications, and human and social aspects. The book by Michael Sipser focuses on understanding the science of computation itself. Upon reading, I learned mostly about the three theories. The first theory is Automata Theory, which provides the basis for programming languages, compilers, and text processing. Then we have Computability Theory, which defines the boundaries of problem-solving and teaching that some problems are unsolvable no matter how powerful computers become. Finally, we have Complexity Theory, which gives the tools to analyze time and resource efficiency, shaping how algorithms are designed in real-world systems.</p>
+            <p>In shorter terms, these theories provide scientific reasoning showing what computers can or can’t do efficiently or inefficiently. Additionally, I learned that these theories are important in knowing the logic behind computation. Before taking BSCS, I was only educated on the general knowledge about computers. Now, I see how computers are not just one thing but are composed of many different aspects that make them work the way they do. One of these things is systems, which manage and create hardware and software programs that allow computers to function effectively. In other words, the software controls what the hardware does.</p>
+            <p>When I first encountered computer science, I honestly thought job options were limited. I was amazed when I learned that technology was a foundation for many careers. For example, in healthcare, data analytics uses technology to predict disease outbreaks, and as for business, it can be used in digital banking as well as e-commerce. Those fields are just a portion of what technology has opened new advancements for, but it isn’t just applicable for different careers. It also helps us individuals every day, from things like sending messages to storing confidential information. Computer science helps us do daily activities practically while still keeping our data private.</p>
+            <p>Technology isn’t solely about the computer science field; there are other fields as well that contribute to new advancements that we see every day. These include computer engineering, information systems, information technology, and software engineering. All of these share computing fundamentals like programming, data, and systems. In summary, computer science is an important major, especially in today’s modern world. Along with the other four majors, they all contribute to the innovative and practical improvements of systems we use in our day-to-day routines. Researching this topic has helped me understand the concepts more deeply. I hope that as we continue to create these portfolios, I will be able to dig deeper into each topic as well as come back to these outputs in the future when I need a refresher.</p>
+
+            <h2>References</h2>
+            <ul class="citation">
+                <li>ACM/IEEE. (2006). Computing Curricula 2005: The Overview Report. ACM & IEEE.</li>
+                <li>ACM. (2013). Computer Science Curricula 2013. ACM & IEEE.</li>
+                <li>IEEE/ACM. (2016). Computer Engineering Curricula 2016. IEEE/ACM.</li>
+                <li>Sommerville, I. (2016). Software Engineering (10th ed.). Pearson.</li>
+                <li>Laudon, K. C., & Laudon, J. P. (2019). Management Information Systems (16th ed.). Pearson.</li>
+                <li>Patterson, D. A., & Hennessy, J. L. (2013). Computer Organization and Design (5th ed.). Morgan Kaufmann</li>
+                <li>Denning, P. J. (1999). Computer Science: The Discipline. Encyclopedia of Computer Science.</li>
+                <li>Brookshear, J. G., & Brylow, D. (2019). Computer Science: An Overview (13th ed.). Pearson.</li>
+                <li>Sipser, M. (2012). Introduction to the Theory of Computation (3rd ed.). Cengage Learning.</li>
+                <li>Knuth, D. (1997). The Art of Computer Programming. Addison-Wesley.</li>
+                <li>Fortnow, L., & Vardi, M. Y. (Eds.). (2010). ACM Transactions on Computation Theory (ACM ToCT). Association for Computing Machinery.</li>
+                <li>Elsevier. (1967). Information and Computation. Elsevier.</li>
+                <li>Society for Industrial and Applied Mathematics. (1972). SIAM Journal on Computing. SIAM.</li>
+                <li>Elsevier. (1971–present). Information Processing Letters. Elsevier.</li>
+                <li>Piantadosi, S. T., Tenenbaum, J. B., & Goodman, N. D. (2012). Bootstrapping in a language of thought: A formal model of numerical concept learning. Cognition.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>BSCS - 1</p>
+    </footer>
+
+</body>
+</html>

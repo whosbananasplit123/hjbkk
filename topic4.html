@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 4: Computer Hardware and Software</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            overflow-y: auto; 
+            height: auto;
+            background-image: 
+                linear-gradient(to bottom, rgba(96, 141, 100, 0.9), rgba(196, 78, 66, 0.9)),
+                url('bg.png');
+            background-attachment: fixed;
+        }
+        main {
+            height: auto;
+            margin-top: 100px;
+            margin-bottom: 60px;
+            padding-bottom: 50px;
+        }
+        .content-container {
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: rgba(28, 0, 1, 0.7);
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid var(--earth-orange);
+            color: #fff;
+        }
+        .back-link {
+            position: absolute;
+            top: 25px;
+            right: 50px;
+            color: var(--sun-yellow);
+            font-family: 'Gochi Hand', cursive;
+            font-size: 1.5rem;
+            text-decoration: none;
+            z-index: 200;
+            text-shadow: 2px 2px 0px var(--clay-red);
+        }
+        .back-link:hover { text-decoration: underline; color: #fff; }
+        
+        h1 { color: var(--sun-yellow); text-shadow: 3px 3px 0px var(--clay-red); }
+        h2 {
+            font-family: 'Gochi Hand', cursive;
+            color: var(--tangerine);
+            margin-top: 30px;
+            font-size: 2rem;
+            text-shadow: 2px 2px 0px var(--shadow-black);
+        }
+        h3 {
+            font-family: 'Patrick Hand', cursive;
+            color: var(--sand-pale);
+            font-size: 1.5rem;
+            margin-top: 20px;
+            border-bottom: 1px solid var(--earth-orange);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        ul { margin-left: 20px; margin-bottom: 20px; }
+        li { margin-bottom: 10px; font-family: 'Roboto', sans-serif; line-height: 1.6; }
+        
+        .citation { font-size: 0.8rem; color: #ccc; list-style-type: none; padding-left: 0; }
+        .citation li { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">rina's <br><span>port-folio</span></div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <h1 class="title-text center-title">Computer Hardware and Software</h1>
+            
+            <h2>Computer Hardware</h2>
+            <p class="body-text">
+                Computer hardware refers to the physical components of a computing system — processors (CPUs), memory (RAM), storage devices (HDD/SSD), motherboards, input/output devices, buses, and peripheral components. Hardware design defines the platform on which software runs and influences performance, power consumption, reliability, and cost.
+            </p>
+
+            <h3>Major Components and Roles</h3>
+            <ul>
+                <li><strong>CPU / Processor:</strong> Executes instructions; architecture (RISC vs. CISC) affects instruction set and performance.</li>
+                <li><strong>Memory hierarchy:</strong> Registers, caches, main memory (RAM), secondary storage — balancing speed and capacity.</li>
+                <li><strong>Storage:</strong> Persistent storage (SSDs/HDDs) for long-term data; I/O characteristics influence application design.</li>
+                <li><strong>Motherboard & chipset:</strong> Connects components, supplies buses and I/O controllers.</li>
+                <li><strong>I/O & networking hardware:</strong> NICs, GPUs, sensors, and peripheral controllers enable communication and specialized processing.</li>
+            </ul>
+
+            <h3>Design Principles</h3>
+            <ul>
+                <li>Increasing parallelism (multicore processors).</li>
+                <li>Energy efficiency and mobile-first designs (RISC architectures such as ARM/RISC-V).</li>
+                <li>Hardware-software co-design: compilers and OS tuned to hardware capabilities.</li>
+            </ul>
+
+            <h2>Computer Software</h2>
+            <p class="body-text">
+                Software is the set of instructions, programs, and data that tell hardware what to do. Software ranges from low-level firmware to high-level applications and services.
+            </p>
+
+            <h3>Major Categories</h3>
+            <ul>
+                <li><strong>System Software:</strong> Operating systems, device drivers, utility programs — manage hardware and provide services.</li>
+                <li><strong>Programming Tools / Development Software:</strong> Compilers, interpreters, IDEs, and debuggers.</li>
+                <li><strong>Application Software:</strong> End-user programs (productivity suites, browsers, mobile apps).</li>
+                <li><strong>Middleware:</strong> Software that connects applications and services (databases, application servers, message brokers).</li>
+                <li><strong>Embedded Software / Firmware:</strong> Programs tightly coupled with hardware in devices (IoT, appliances, cars).</li>
+            </ul>
+
+            <h3>Software Engineering and Lifecycle</h3>
+            <ul>
+                <li><strong>Process:</strong> Requirements → Design → Implementation → Testing → Deployment → Maintenance.</li>
+                <li><strong>Quality attributes:</strong> reliability, security, usability, maintainability, performance.</li>
+                <li><strong>Methodologies:</strong> Waterfall, Agile, DevOps, continuous integration and delivery.</li>
+            </ul>
+
+            <h2>Implementation in Different Community Institutions</h2>
+
+            <h3>1. Education (Schools, Universities)</h3>
+            <ul>
+                <li><strong>Use cases:</strong> Learning management systems (LMS), computer labs, online learning platforms, administrative MIS.</li>
+                <li><strong>Hardware:</strong> Classroom PCs, tablets, reliable networks, servers for LMS and storage.</li>
+                <li><strong>Software:</strong> Moodle, Canvas, Microsoft 365, digital content tools.</li>
+                <li><strong>Considerations:</strong> Teacher ICT skills, infrastructure equity, privacy and data protection.</li>
+            </ul>
+
+            <h3>2. Healthcare (Clinics, Hospitals, Health Centers)</h3>
+            <ul>
+                <li><strong>Use cases:</strong> Electronic Health Records (EHR), telemedicine, clinical decision support.</li>
+                <li><strong>Hardware:</strong> Secure servers, PACS imaging, client terminals, reliable networks.</li>
+                <li><strong>Software:</strong> EHR systems, patient portals, practice management software.</li>
+                <li><strong>Considerations:</strong> Privacy (HIPAA/GDPR), interoperability, training, uptime.</li>
+            </ul>
+
+            <h3>3. Government / Public Services</h3>
+            <ul>
+                <li><strong>Use cases:</strong> E-government portals, tax and licensing systems, citizen records.</li>
+                <li><strong>Hardware:</strong> Data centers or cloud platforms, secure terminals, redundancy.</li>
+                <li><strong>Software:</strong> Case management, municipal MIS, online payment systems.</li>
+                <li><strong>Considerations:</strong> Accessibility, transparency, digital inclusion, cybersecurity.</li>
+            </ul>
+
+            <h3>4. Businesses (SMEs and Enterprises)</h3>
+            <ul>
+                <li><strong>Use cases:</strong> ERP, CRM, accounting, e-commerce.</li>
+                <li><strong>Hardware:</strong> Servers, POS systems, employee workstations.</li>
+                <li><strong>Software:</strong> Enterprise tools (SAP, Oracle), cloud-based apps, collaboration tools.</li>
+                <li><strong>Considerations:</strong> Cost, scalability, vendor lock-in, data security.</li>
+            </ul>
+
+            <h2>Analysis and Reflection</h2>
+            <p class="body-text">
+                The fast-paced growth of both computer hardware and software has completely transformed the way people and institutions function today. What used to require large, expensive machines can now be done on compact, energy-efficient devices that fit in our hands or sit quietly in classrooms and offices. Modern hardware—ranging from powerful multicore processors to cloud-connected servers—has made it possible for communities, schools, hospitals, and local governments to access tools that were once only available to big corporations or research labs.
+            </p>
+            <p class="body-text">
+                At the same time, software has evolved just as rapidly, moving from basic desktop programs to intelligent systems that support real-time communication, data analysis, and even artificial intelligence. Yet despite all these impressive developments, technology by itself doesn’t guarantee success. Many institutions still struggle to implement these innovations effectively. In schools, for example, simply providing computers or tablets is not enough. Teachers need proper training, and schools must have reliable internet connections and technical support.
+            </p>
+            <p class="body-text">
+                Without these, hardware and software often end up underused or even abandoned. The same pattern appears in healthcare. Electronic health records and telemedicine offer tremendous benefits, but without proper data protection, user training, and system integration, they can cause new problems instead of solving old ones.
+            </p>
+            <p class="body-text">
+                A major takeaway from observing these trends is the importance of standards and openness. When systems are built to work together—through open-source software or shared data standards—they become more sustainable and less dependent on expensive vendors. This kind of interoperability helps institutions collaborate and grow without being locked into one provider or technology.
+            </p>
+            <p class="body-text">
+                Digital equity is another crucial issue. Not every community has equal access to reliable hardware, internet, or digital skills. Bridging this gap requires more than just providing devices; it demands thoughtful planning that includes training, support, and policies to ensure no one is left behind.
+            </p>
+            <p class="body-text">
+                Security and privacy also need constant attention, especially as institutions rely more on cloud services and online platforms. In the end, the relationship between hardware and software is much more than technical—it’s social. It affects how we learn, heal, work, and govern. The challenge is to use these tools wisely, aligning them with human needs, organizational goals, and ethical values. When that balance is achieved, technology becomes more than a machine; it becomes a bridge toward progress, inclusion, and shared opportunity for all.
+            </p>
+
+            <h2>References</h2>
+            <ul class="citation">
+                <li>Hennessy, J. L., & Patterson, D. A. (2017). Computer Architecture: A Quantitative Approach (6th ed.). Morgan Kaufmann.</li>
+                <li>Patterson, D. A., & Hennessy, J. L. (2008). Computer Organization and Design: The Hardware/Software Interface(4th ed.). Morgan Kaufmann.</li>
+                <li>Tanenbaum, A. S., & Austin, T. (2012). Structured Computer Organization (6th ed.). Pearson.</li>
+                <li>IEEE Transactions on Computers. (Ongoing). Institute of Electrical and Electronics Engineers.</li>
+                <li>IEEE Computer Architecture resources and overview articles. (Various authors, various years).</li>
+                <li>Sommerville, I. (2015). Software Engineering (10th ed.). Pearson.</li>
+                <li>Pressman, R. S., & Maxim, B. R. (2014). Software Engineering: A Practitioner’s Approach (8th ed.). McGraw-Hill.</li>
+                <li>IEEE Software (journal). (Ongoing). IEEE Computer Society.</li>
+                <li>ACM Computing Surveys (journal). (Ongoing). Association for Computing Machinery.</li>
+                <li>Selected conference proceedings and papers on software quality and methodologies.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>BSCS - 1</p>
+    </footer>
+
+</body>
+</html>

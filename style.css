@@ -1,0 +1,334 @@
+/* ----- GLOBAL RESETS & VARS ----- */
+:root {
+    /* --- EARTHY PALETTE --- */
+    --earth-orange: #de8a41;
+    --sun-yellow:   #ffcf20;
+    --jungle-green: #608d64;
+    --clay-red:     #c44e42;
+    --sand-pale:    #e8a358;
+
+    /* --- MAPPING TO DESIGN --- */
+    --bg-color: var(--jungle-green);
+    --primary-text: var(--sun-yellow); 
+    --secondary-text: #fff; 
+    
+    --title-font: 'Gochi Hand', cursive; 
+    --body-font: 'Roboto', sans-serif;
+    
+    --header-height: 80px;
+    --footer-height: 40px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: var(--bg-color);
+    
+    /* BACKGROUND */
+    background-image: 
+        linear-gradient(to bottom, rgba(96, 141, 100, 0.85), rgba(196, 78, 66, 0.7)),
+        url('bg.png');
+        
+    background-size: cover;       
+    background-position: center;  
+    background-attachment: fixed; 
+    
+    font-family: var(--body-font);
+    color: var(--secondary-text);
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+}
+
+.relative-container { position: relative; }
+
+/* ----- TYPOGRAPHY ----- */
+.title-text {
+    font-family: var(--title-font);
+    color: var(--primary-text);
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 0px var(--clay-red);
+}
+
+.body-text {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.large-body {
+    font-size: 1.8rem;
+    color: var(--sand-pale);
+    font-weight: bold;
+    text-shadow: 2px 2px 0px var(--clay-red);
+}
+
+.center-title { text-align: center; }
+.center-text { text-align: center; }
+
+/* ----- HEADER ----- */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 10px 50px;
+    z-index: 100;
+    background-color: rgba(96, 141, 100, 0.95); 
+    border-bottom: 3px solid var(--earth-orange);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo { 
+    font-family: var(--title-font); 
+    color: #fff; 
+    font-size: 1.5rem; 
+    line-height: 0.8; 
+}
+.logo span { 
+    color: var(--sun-yellow); 
+    font-size: 2rem; 
+    font-weight: bold; 
+    text-shadow: 1px 1px 0px var(--clay-red);
+}
+
+nav ul { list-style: none; display: flex; gap: 30px; }
+
+nav ul li a { 
+    text-decoration: none; 
+    color: #fff; 
+    font-weight: bold; 
+    padding-bottom: 5px; 
+    transition: color 0.3s; 
+    cursor: pointer; 
+}
+
+nav ul li a.active { 
+    color: var(--sun-yellow); 
+    border-bottom: 2px solid var(--sun-yellow); 
+}
+
+/* ----- FOOTER ----- */
+footer {
+    position: fixed;
+    bottom: 0; left: 0; width: 100%; height: var(--footer-height);
+    background-color: rgba(196, 78, 66, 0.95);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--sand-pale); 
+    font-size: 0.8rem; z-index: 100;
+    border-top: 2px solid var(--earth-orange);
+}
+
+/* ----- MAIN CONTAINER ----- */
+main {
+    margin-top: var(--header-height);
+    height: calc(100vh - var(--header-height) - var(--footer-height));
+    position: relative; 
+    width: 100%;
+}
+
+/* Sections handles scrolling now */
+section {
+    position: absolute; top: 0; left: 0; width: 100%; 
+    height: 100%; 
+    display: none; 
+    padding: 20px 50px; 
+    opacity: 0; 
+    transition: opacity 0.4s ease-in-out;
+    
+    /* Allow scrolling within the section if content is tall */
+    overflow-y: auto; 
+    scrollbar-width: none; 
+}
+section::-webkit-scrollbar { display: none; } 
+
+section.active-section { 
+    display: flex; 
+    opacity: 1; 
+    z-index: 10; 
+}
+
+/* ----- LAYOUT ----- */
+.full-height-split { flex-direction: row; }
+.full-height-column { flex-direction: column; }
+.split-left, .split-right { flex: 1; display: flex; flex-direction: column; }
+
+.content-center { justify-content: center; }
+.flex-end { justify-content: flex-end; align-items: center; }
+.text-left { align-items: flex-start; padding-right: 50px; }
+
+/* ----- BUTTONS ----- */
+.button-group { display: flex; gap: 20px; z-index: 20; position: relative; }
+
+.btn {
+    background-color: var(--earth-orange); 
+    border: 2px solid #fff;
+    padding: 15px 40px;
+    font-family: var(--title-font); 
+    font-size: 1.2rem; 
+    color: #fff;
+    cursor: pointer; 
+    box-shadow: 4px 4px 0px var(--clay-red); 
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--clay-red);
+    color: var(--sun-yellow);
+    transform: scale(1.05);
+}
+
+.btn:active { 
+    transform: translate(2px, 2px); 
+    box-shadow: 1px 1px 0px var(--clay-red); 
+}
+
+/* ----- IMAGES & SPECIFICS ----- */
+
+/* Add pointer-events: none to ALL decorations so clicks pass through */
+.hero-simba, 
+.decorative-parrot, 
+.decorative-zebra, 
+.decorative-elephant, 
+.leaves-decoration {
+    pointer-events: none;
+}
+
+/* Home - SIMBA RESIZED HERE */
+.hero-simba {
+    width: 60%; /* Reduced from 80% */
+    max-width: 450px; /* Reduced from 700px */
+    object-fit: contain;
+    align-self: center; 
+    margin-bottom: 40px; /* More space from bottom */
+}
+
+/* About */
+.profile-photo {
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 5px 5px 0px rgba(0,0,0,0.3);
+    border: 4px solid var(--earth-orange);
+}
+.decorative-parrot {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 130px;
+    height: auto;
+    z-index: 1;
+}
+
+/* Portfolios & Tables */
+.portfolio-list {
+    display: flex; flex-direction: column; gap: 15px;
+    width: 80%; margin: 0 auto; z-index: 2;
+    padding-bottom: 20px;
+}
+
+.portfolio-link-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none; 
+    cursor: pointer;
+    transition: transform 0.2s;
+    background-color: rgba(96, 141, 100, 0.6); 
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid var(--earth-orange);
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+}
+
+.portfolio-link-wrapper:hover {
+    transform: scale(1.02);
+    border-color: var(--sun-yellow);
+    background-color: rgba(196, 78, 66, 0.8); 
+}
+
+.portfolio-link-wrapper:hover .port-title {
+    color: var(--sun-yellow);
+    text-decoration: none;
+}
+
+.port-thumb {
+    width: 280px;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid #fff;
+}
+.wide-thumb { width: 350px; }
+
+.port-title {
+    font-family: var(--body-font); 
+    color: #fff;
+    font-size: 1.5rem; 
+    font-weight: bold;
+    text-shadow: 1px 1px 2px var(--clay-red);
+}
+
+.decorative-zebra {
+    position: absolute;
+    bottom: 0; right: 20px;
+    width: 250px; height: auto;
+    z-index: 1;
+}
+
+.decorative-elephant {
+    position: absolute;
+    bottom: 0; right: 20px; 
+    width: 220px; height: auto;
+    z-index: 1;
+}
+
+/* Reflection */
+.reflection-images {
+    display: flex; justify-content: center; gap: 20px;
+    margin-bottom: 20px; height: 35%;
+}
+.reflection-img {
+    height: 100%; width: auto;
+    object-fit: contain;
+}
+.reflection-content { width: 70%; margin: 0 auto; }
+
+/* Contact Section */
+.leaves-decoration {
+    width: 100%;
+    max-width: 600px; 
+    height: auto;
+    display: block;
+    margin: 0 auto -20px auto; 
+}
+
+.contact-info-container {
+    display: flex; flex-direction: column; gap: 30px; margin-top: 40px;
+    padding-bottom: 50px; 
+}
+.contact-item {
+    display: flex; align-items: center; justify-content: center; gap: 30px;
+}
+.contact-icon {
+    width: 60px; height: auto;
+    mix-blend-mode: normal; 
+    border-radius: 5px;
+    background-color: var(--sun-yellow); 
+    padding: 8px;
+    border: 3px solid var(--clay-red);
+    box-shadow: 3px 3px 0px rgba(0,0,0,0.2);
+}
+.contact-text {
+    font-size: 2rem; font-weight: bold; margin: 0;
+    font-family: var(--body-font);
+    color: var(--sand-pale); 
+    text-shadow: 2px 2px 4px var(--clay-red);
+}

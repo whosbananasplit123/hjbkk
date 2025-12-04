@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 2: Data, Information, and Information Systems</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            overflow-y: auto; 
+            height: auto;
+            background-image: 
+                linear-gradient(to bottom, rgba(96, 141, 100, 0.9), rgba(196, 78, 66, 0.9)),
+                url('bg.png');
+            background-attachment: fixed;
+        }
+        main {
+            height: auto;
+            margin-top: 100px;
+            margin-bottom: 60px;
+            padding-bottom: 50px;
+        }
+        .content-container {
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: rgba(28, 0, 1, 0.7);
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid var(--earth-orange);
+            color: #fff;
+        }
+        .back-link {
+            position: absolute;
+            top: 25px;
+            right: 50px;
+            color: var(--sun-yellow);
+            font-family: 'Gochi Hand', cursive;
+            font-size: 1.5rem;
+            text-decoration: none;
+            z-index: 200;
+            text-shadow: 2px 2px 0px var(--clay-red);
+        }
+        .back-link:hover { text-decoration: underline; color: #fff; }
+        
+        h1 { color: var(--sun-yellow); text-shadow: 3px 3px 0px var(--clay-red); }
+        h2 {
+            font-family: 'Gochi Hand', cursive;
+            color: var(--tangerine);
+            margin-top: 30px;
+            font-size: 2rem;
+            text-shadow: 2px 2px 0px var(--shadow-black);
+        }
+        h3 {
+            font-family: 'Patrick Hand', cursive;
+            color: var(--sand-pale);
+            font-size: 1.5rem;
+            margin-top: 20px;
+            border-bottom: 1px solid var(--earth-orange);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        ul { margin-left: 20px; margin-bottom: 20px; }
+        li { margin-bottom: 10px; font-family: 'Roboto', sans-serif; line-height: 1.6; }
+        
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: rgba(255,255,255,0.1);
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: var(--earth-orange);
+            color: var(--sun-yellow);
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2rem;
+        }
+        
+        .citation { font-size: 0.8rem; color: #ccc; list-style-type: none; padding-left: 0; }
+        .citation li { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">rina's <br><span>port-folio</span></div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <h1 class="title-text center-title">Data and Information</h1>
+            
+            <h2>What is Data and Information?</h2>
+            <p class="body-text">
+                <strong>DATA</strong> consists of raw, unorganized facts, figures, symbols, or observations, such as numbers, text, or images, without inherent meaning or context.
+            </p>
+            <p class="body-text">
+                <strong>INFORMATION</strong> is data that has been processed, organized, interpreted, and given context, making it meaningful, useful, and capable of providing insights for decision-making.
+            </p>
+
+            <h3>Data vs. Information</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Data</th>
+                        <th>Information</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Definition</td>
+                        <td>Raw, unprocessed facts (numbers, text, symbols, binary).</td>
+                        <td>Processed and organized data that carries meaning and usefulness.</td>
+                    </tr>
+                    <tr>
+                        <td>Form</td>
+                        <td>Binary digits (0 and 1), numbers, words, images, sounds in raw form</td>
+                        <td>Reports, messages, answers, meaningful outputs.</td>
+                    </tr>
+                    <tr>
+                        <td>Example (General)</td>
+                        <td>42, 75, 89</td>
+                        <td>"The average score is 75."</td>
+                    </tr>
+                    <tr>
+                        <td>Example (Binary)</td>
+                        <td>01001000 01001001</td>
+                        <td>The word <strong>HI</strong> (when decoded)</td>
+                    </tr>
+                    <tr>
+                        <td>Real-world Example</td>
+                        <td>A music file stored as binary data ('110010...')</td>
+                        <td>The song you hear when the file is played</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Information Systems</h2>
+            <p class="body-text">
+                Are structured setups that collect, process, store, and distribute information to support decision-making, coordination, control, analysis, and visualization in an organization. It combines people, technology, processes, and data to manage and use information effectively.
+            </p>
+
+            <h3>Data and information in Information Systems</h3>
+            <p class="body-text"><strong>Data</strong></p>
+            <ul>
+                <li>Customer name, age, and phone number entered into a database.</li>
+                <li>Sales transactions recorded at a cashier.</li>
+                <li>Attendance logs from an employee time-in system.</li>
+            </ul>
+            <p class="body-text"><strong>Information</strong></p>
+            <ul>
+                <li>A sales report showing which product sold the most this month.</li>
+                <li>An HR dashboard summarizing employee attendance rates.</li>
+                <li>Customer purchase patterns generated from transaction data</li>
+            </ul>
+
+            <h3>Components of Information Systems</h3>
+            <ul>
+                <li><strong>HARDWARE</strong> – physical devices like computers, servers, and networking equipment.</li>
+                <li><strong>SOFTWARE</strong> – programs and applications that process and manage data.</li>
+                <li><strong>DATA</strong> – raw facts and figures that become meaningful information after processing.</li>
+                <li><strong>PEOPLE</strong> – users who interact with the system, from IT specialists to decision-makers.</li>
+                <li><strong>PROCESSES</strong> – rules, procedures, and methods for handling and using information.</li>
+            </ul>
+
+            <h2>Types of Information Systems</h2>
+            
+            <h3>Process Control Systems (PCS)</h3>
+            <ul>
+                <li><strong>What it is:</strong> A PCS (often implemented as PLCs, Distributed Control Systems—DCS—or SCADA) monitors and controls physical processes in real time (manufacturing, utilities, chemical plants).</li>
+                <li><strong>Who uses it:</strong> Plant operators, control engineers, maintenance teams, safety officers, and automation specialists.</li>
+                <li><strong>What it does:</strong> Reads sensors (temperature, pressure, flow) and sends commands to actuators (valves, motors). Implements closed-loop control and feedback for precise automatic control. Enforces safety interlocks and emergency shutdowns. Provides real-time monitoring, alarm generation, and historical trending of process variables. Prioritizes determinism and real-time guarantees over heavy data analysis.</li>
+                <li><strong>Example:</strong> A water treatment plant SCADA system: measures water flow and chemical levels, automatically adjusts dosing pumps, triggers alarms if unsafe levels occur, and logs events for regulatory reporting.</li>
+            </ul>
+
+            <h3>Transaction Processing Systems (TPS)</h3>
+            <ul>
+                <li><strong>What it is:</strong> A TPS records and processes the routine, day-to-day transactions of an organization. It is the operational backbone that captures business events as they occur.</li>
+                <li><strong>Who uses it:</strong> Clerks, cashiers, tellers, front-line staff, and system administrators. Indirectly used by finance and operations teams that rely on transaction logs.</li>
+                <li><strong>What it does:</strong> Captures transactions (sales, payments, reservations, inventory updates). Ensures accuracy, consistency and durability (often via ACID properties in OLTP systems). Provides very high throughput and low latency for many small operations. Maintains audit trails, receipts, and logs for compliance and reconciliation. May support both online (real-time) and batch processing.</li>
+                <li><strong>Example:</strong> A supermarket Point-Of-Sale (POS) system: scans barcodes, calculates totals, updates inventory, prints receipts, and sends the sales record to the central database immediately.</li>
+            </ul>
+
+            <h3>Decision Support Systems (DSS)</h3>
+            <ul>
+                <li><strong>What it is:</strong> A DSS helps managers and analysts make semi-structured or unstructured decisions by combining data access, analytical models, and interactive tools.</li>
+                <li><strong>Who uses it:</strong> Business analysts, senior managers, planners, data scientists, consultants — anyone making decisions that require modeling, simulation, or scenario analysis.</li>
+                <li><strong>What it does:</strong> Provides interactive “what-if” analysis, simulation, optimization, and forecasting. Combines data from MIS/TPS and external sources, and applies models (statistical, optimization, simulation). Offers visualizations, scenario comparison, sensitivity analysis, and decision models. Supports ad-hoc queries rather than only prebuilt reports.</li>
+                <li><strong>Example:</strong> A supply-chain DSS that simulates different demand scenarios to optimize inventory levels and transportation routes — showing cost and service tradeoffs under each scenario.</li>
+            </ul>
+
+            <h3>Management Information Systems (MIS)</h3>
+            <ul>
+                <li><strong>What it is:</strong> MIS transforms raw data (often from TPS) into structured, routine reports and summaries to support managerial planning and control.</li>
+                <li><strong>Who uses it:</strong> Middle managers, department heads, operations managers, and business analysts.</li>
+                <li><strong>What it does:</strong> Aggregates and summarizes transactional data into periodic reports (daily, weekly, monthly). Generates standard reports: sales summaries, inventory levels, payroll reports, budget variance reports. Provides exception or variance reporting to highlight items that need attention. Supports operational planning and performance monitoring rather than ad-hoc analysis.</li>
+                <li><strong>Example:</strong> A retail chain MIS that produces weekly sales and inventory reports for regional managers showing top-selling SKUs, stockouts, and store performance so managers can reorder or reassign stock.</li>
+            </ul>
+
+            <h3>Executive Information Systems (EIS)</h3>
+            <ul>
+                <li><strong>What it is:</strong> An EIS (executive dashboard) provides top executives with a concise, high-level view of critical internal and external indicators to support strategic decision-making.</li>
+                <li><strong>Who uses it:</strong> CEOs, CFOs, COOs, board members, and other senior executives.</li>
+                <li><strong>What it does:</strong> Presents highly summarized KPIs, trend lines, and alerts tailored to executive needs. Integrates internal data (from MIS/DSS/TPS) with external sources (market data, competitor info, macroeconomic indicators). Enables drill-down from summary metrics to underlying details, quick snapshot comparisons, and mobile access. Focuses on strategic insights, early warning signals, and performance against objectives.</li>
+                <li><strong>Example:</strong> A CEO dashboard that displays consolidated revenue vs target, operating margin, cash position, customer churn rate, and a live feed of competitor/market news — with the ability to click a KPI to drill down into the region or product causing changes.</li>
+            </ul>
+
+            <h2>Analysis and Reflection</h2>
+            <p class="body-text">
+                As a computer science student, it is important to learn the how, why and what of the technological world. Before learning how to create algorithms, we must know the groundwork behind them, one of these are information systems. Information systems are essential in transforming raw data into meaningful information that helps us in decision-making. Going into depth about this topic makes us understand not only how organizations function but also how information is used in our daily lives.
+            </p>
+            <p class="body-text">
+                Information systems are structured setups that contain many components. The first one is the people, these are those who are behind the organization and those who use it. There are specific systems that cater to a specific group of people. Operational-level systems are Transaction Processing Systems (TPS) and Process Control Systems (PCS), which are used by workers for basic reporting. As for middle management level, this includes the Decision Support Systems (DSS) and Management Information Systems (MIS), which are used by managers and senior managers. And lastly, the executive level contains Executive Information Systems (EIS), which are used by executives.
+            </p>
+            <p class="body-text">
+                The next component is its process, information systems collect data using hardware and software to process and store it in databases that generate outputs like reports. The last component is data, which refers to raw and unorganized facts that lack context or meaning but are important to the system’s function. When the data is processed and organized, it becomes information—in other words, the data now has context.
+            </p>
+            <p class="body-text">
+                In senior high school, we were tasked to conduct a study on the efficacy of coconut husks as a water purifier. After collecting data, I noticed how unorganized and confusing it was to understand without context. We were able to organize our data and label each of them with their accurate meaning through a data analysis tool. After that, we were able to continue our analysis efficiently and decide easily what changes to make within our experimentation. This shows how much more efficient we can be when we have systems that aid our daily tasks. Though we must acknowledge that there is always an ethical responsibility we are obliged to follow to avoid misusing information and privacy-related issues when using information systems.
+            </p>
+            <p class="body-text">
+                In summary, I have realized how organizations rely on information systems for operations, management and strategies. Technology has a growing role in the modern world, and it’s important to understand how it works. This topic shed light on how information systems are not just tools, but are essential systems that create decisions, relationships and opportunities in our daily lives.
+            </p>
+
+            <h2>References</h2>
+            <ul class="citation">
+                <li>Ackoff, R. L. (1989). From data to wisdom. Journal of Applied Systems Analysis, 16(1), 3–9.</li>
+                <li>Bocij, P., Greasley, A., & Hickie, S. (2019). Business information systems: Technology, development and management for the modern business (6th ed.).</li>
+                <li>Pearson.</li>
+                <li>Laudon, K. C., & Laudon, J. P. (2020). Management information systems: Managing the digital firm (16th ed.). Pearson.</li>
+                <li>O’Brien, J. A., & Marakas, G. M. (2011). Management information systems (10th ed.). McGraw-Hill/Irwin.</li>
+                <li>Rowley, J. (2007). The wisdom hierarchy: Representations of the DIKW hierarchy. Journal of Information Science, 33(2), 163–180.</li>
+                <li>Stair, R., & Reynolds, G. (2019). Principles of information systems (13th ed.). Cengage Learning.</li>
+                <li>Turban, E., Pollard, C., & Wood, G. (2018). Information technology for management: On-demand strategies for performance, growth, and sustainability (11th ed.).</li>
+                <li>Wiley.</li>
+                <li>Zins, C. (2007). Conceptual approaches for defining data, information, and knowledge.</li>
+                <li>Journal of the American Society for Information Science and Technology, 58(4), 479–493.</li>
+                <li>Mariecarrier. (2025, September 2). 5 Types of information systems. Florida Tech.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>BSCS - 1</p>
+    </footer>
+
+</body>
+</html>

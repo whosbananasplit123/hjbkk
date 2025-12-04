@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 3: Number Systems</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            overflow-y: auto; 
+            height: auto;
+            background-image: 
+                linear-gradient(to bottom, rgba(96, 141, 100, 0.9), rgba(196, 78, 66, 0.9)),
+                url('bg.png');
+            background-attachment: fixed;
+        }
+        main {
+            height: auto;
+            margin-top: 100px;
+            margin-bottom: 60px;
+            padding-bottom: 50px;
+        }
+        .content-container {
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: rgba(28, 0, 1, 0.7);
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid var(--earth-orange);
+            color: #fff;
+        }
+        .back-link {
+            position: absolute;
+            top: 25px;
+            right: 50px;
+            color: var(--sun-yellow);
+            font-family: 'Gochi Hand', cursive;
+            font-size: 1.5rem;
+            text-decoration: none;
+            z-index: 200;
+            text-shadow: 2px 2px 0px var(--clay-red);
+        }
+        .back-link:hover { text-decoration: underline; color: #fff; }
+        
+        h1 { color: var(--sun-yellow); text-shadow: 3px 3px 0px var(--clay-red); }
+        h2 {
+            font-family: 'Gochi Hand', cursive;
+            color: var(--tangerine);
+            margin-top: 30px;
+            font-size: 2rem;
+            text-shadow: 2px 2px 0px var(--shadow-black);
+        }
+        h3 {
+            font-family: 'Patrick Hand', cursive;
+            color: var(--sand-pale);
+            font-size: 1.5rem;
+            margin-top: 20px;
+            border-bottom: 1px solid var(--earth-orange);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        ul { margin-left: 20px; margin-bottom: 20px; }
+        li { margin-bottom: 10px; font-family: 'Roboto', sans-serif; line-height: 1.6; }
+        
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: rgba(255,255,255,0.1);
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: var(--earth-orange);
+            color: var(--sun-yellow);
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2rem;
+        }
+        
+        .citation { font-size: 0.8rem; color: #ccc; list-style-type: none; padding-left: 0; }
+        .citation li { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">rina's <br><span>port-folio</span></div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <h1 class="title-text center-title">Number Systems</h1>
+            
+            <h2>What are Number Systems?</h2>
+            <p class="body-text">
+                A number system (or numeral system) is a systematic way to represent numbers using a set of symbols (digits) and rules for how those symbols combine to express quantities. Modern widely-used systems are mostly positional: the value of a digit depends on its position (place) and the base (radix) of the system.
+            </p>
+            <p class="body-text">
+                Positional notation uses powers of the base for each place. For example, in base-10 the rightmost digit is ×10⁰, next is ×10¹, etc. Non-positional systems (historical examples such as Roman numerals) do not use place value.
+            </p>
+
+            <p class="body-text">Every number system has:</p>
+            <ul>
+                <li><strong>A base (radix):</strong> how many digits it uses.</li>
+                <li><strong>Digits:</strong> the symbols used.</li>
+                <li><strong>A notation:</strong> the way those digits are arranged to represent values.</li>
+            </ul>
+
+            <h3>What is a radix (base)?</h3>
+            <p class="body-text">
+                The radix (or base) tells how many unique digits a system uses before it “rolls over” to the next position.
+            </p>
+            <ul>
+                <li>Base 2 → Digits: 0, 1</li>
+                <li>Base 10 → Digits: 0–9</li>
+                <li>Base 16 → Digits: 0–9, A–F</li>
+            </ul>
+
+            <h3>What is a notation?</h3>
+            <p class="body-text">
+                The notation shows how digits are written and interpreted. Two main types:
+            </p>
+            <ul>
+                <li><strong>Positional:</strong> value depends on digit’s position (e.g., 345 = 3×10² + 4×10¹ + 5×10⁰).</li>
+                <li><strong>Non-positional:</strong> value of symbol is fixed (e.g., Roman numerals: X = 10 always).</li>
+            </ul>
+
+            <h3>Place Value</h3>
+            <p class="body-text">
+                Each digit’s value is based on: <em>(digit) × (base) position</em>.<br>
+                For example, in binary (base 2):<br>
+                1011₂ = 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11₁₀
+            </p>
+
+            <h2>Types of Number Systems</h2>
+
+            <h3>1. Binary (Base 2)</h3>
+            <ul>
+                <li><strong>Digits used:</strong> 0 and 1</li>
+                <li><strong>Base (Radix):</strong> 2</li>
+                <li><strong>Place values:</strong> powers of 2 (1, 2, 4, 8, 16, 32…)</li>
+                <li><strong>Example:</strong> 1010₂ = (1×8) + (0×4) + (1×2) + (0×1) = 10₁₀</li>
+                <li><strong>Uses:</strong> Used in computers, digital electronics, and logic circuits. Computers store data and perform calculations in binary because hardware uses two voltage states (ON=1, OFF=0).</li>
+                <li><strong>Significance:</strong> Fundamental for programming, CPU operations, and data storage. Binary enables all higher-level number systems (octal, hexadecimal).</li>
+            </ul>
+
+            <h3>2. Octal Number System (Base 8)</h3>
+            <ul>
+                <li><strong>Digits used:</strong> 0–7</li>
+                <li><strong>Base (Radix):</strong> 8</li>
+                <li><strong>Place values:</strong> powers of 8 (1, 8, 64, 512…)</li>
+                <li><strong>Example:</strong> 145₈ = (1×64) + (4×8) + (5×1) = 101₁₀</li>
+                <li><strong>Uses:</strong> Used in early computers, UNIX file permissions, and assembly languages. Often used as a short form for binary (since 1 octal digit = 3 binary bits).</li>
+                <li><strong>Significance:</strong> Simplifies reading long binary sequences (e.g., 110101₂ = 65₈).</li>
+            </ul>
+
+            <h3>3. Decimal Number System (Base 10)</h3>
+            <ul>
+                <li><strong>Digits used:</strong> 0–9</li>
+                <li><strong>Base (Radix):</strong> 10</li>
+                <li><strong>Place values:</strong> powers of 10 (1, 10, 100, 1000…)</li>
+                <li><strong>Example:</strong> 528₁₀ = (5×100) + (2×10) + (8×1)</li>
+                <li><strong>Uses:</strong> Used by humans for counting, measurement, money, and science. Taught universally in schools and used in most calculations.</li>
+                <li><strong>Significance:</strong> Natural for human counting (10 fingers). Foundation for mathematics, accounting, and measurement systems.</li>
+            </ul>
+
+            <h3>4. Hexadecimal Number System (Base 16)</h3>
+            <ul>
+                <li><strong>Digits used:</strong> 0–9 and A–F (where A=10, B=11, …, F=15)</li>
+                <li><strong>Base (Radix):</strong> 16</li>
+                <li><strong>Place values:</strong> powers of 16 (1, 16, 256, 4096…)</li>
+                <li><strong>Example:</strong> 2A₁₆ = (2×16) + (10×1) = 42₁₀</li>
+                <li><strong>Uses:</strong> Used in computer programming, memory addressing, web color codes, and debugging. Easy to convert from binary (1 hex digit = 4 binary bits).</li>
+                <li><strong>Significance:</strong> Provides a compact and readable way to display binary data. Essential for low-level software development and hardware design.</li>
+            </ul>
+
+            <h2>Summary on Types</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Number System</th>
+                        <th>Radix/Base</th>
+                        <th>Digits Used</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Binary</td>
+                        <td>2</td>
+                        <td>0, 1</td>
+                    </tr>
+                    <tr>
+                        <td>Octal</td>
+                        <td>8</td>
+                        <td>0-7</td>
+                    </tr>
+                    <tr>
+                        <td>Decimal</td>
+                        <td>10</td>
+                        <td>0-9</td>
+                    </tr>
+                    <tr>
+                        <td>Hexadecimal</td>
+                        <td>16</td>
+                        <td>0-9, A-F</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Why do they exist?</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Number System</th>
+                        <th>Common Users</th>
+                        <th>Reason</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Binary</td>
+                        <td>Computers</td>
+                        <td>Simplest representation for 2-state hardware</td>
+                    </tr>
+                    <tr>
+                        <td>Octal</td>
+                        <td>Programmers (legacy systems)</td>
+                        <td>Shorter binary grouping (3 bits)</td>
+                    </tr>
+                    <tr>
+                        <td>Decimal</td>
+                        <td>Humans</td>
+                        <td>Natural and universal for daily life</td>
+                    </tr>
+                    <tr>
+                        <td>Hexadecimal</td>
+                        <td>Programmers, engineers</td>
+                        <td>Compact and efficient for binary data representation.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Analysis and Reflection</h2>
+            <p class="body-text">
+                Number systems are the base of all computing work. Each system has a clear role in how information is represented and processed. Binary is the most important. It uses two digits, 0 and 1, which match the on and off states of hardware. Decimal is used by people in daily counting. Octal and hexadecimal help programmers handle binary in shorter forms.
+            </p>
+            <p class="body-text">
+                I learned how each system serves a clear purpose. Binary drives how processors, memory, and digital circuits work. Hexadecimal is common in debugging, memory addressing, and color coding. Decimal remains dominant in accounting and measurement.
+            </p>
+            <p class="body-text">
+                The systems show how logic and math shape modern tools. Understanding number systems changed how I view computers. Every program, image, and file starts as a binary sequence. This structure makes complex systems predictable and measurable. I used to see computers as black boxes. Now I see a clear numeric pattern behind every task.
+            </p>
+            <p class="body-text">
+                The idea of positional notation is key. The value of a digit depends on its place and base. This simple rule allows data to scale. Without this idea, there would be no modern computing. Roman numerals failed because they lacked position-based value. Positional systems solved that.
+            </p>
+            <p class="body-text">
+                This topic connects theory to function. Programmers use these systems daily. Engineers rely on them to design hardware. Students use them to understand data representation. Knowing how they work helps avoid errors and improves precision.
+            </p>
+            <p class="body-text">
+                I also noticed how efficiency matters. A single hexadecimal digit represents four binary digits. A single octal digit represents three. This compression saves time and reduces mistakes in manual conversions. It shows how simplicity supports productivity.
+            </p>
+            <p class="body-text">
+                Number systems reflect how humans think. We build tools to extend our ability to calculate and reason. The systems show a progression from natural counting to machine-level logic. The more I learn, the more I see structure in what seemed random before.
+            </p>
+            <p class="body-text">
+                Understanding number systems is practical. It builds a base for programming, networking, and data analysis. It gives a logical view of how machines translate input into action. It reminds me that technology starts with simple numbers arranged by clear rules.
+            </p>
+
+            <h2>References</h2>
+            <ul class="citation">
+                <li>Mano, M. M., & Ciletti, M. D. (2017). Digital Design (6th ed.). Pearson Education.</li>
+                <li>Patterson, D. A., & Hennessy, J. L. (2014). Computer Organization and Design (5th ed.). Morgan Kaufmann.</li>
+                <li>Stallings, W. (2019). Computer Organization and Architecture (11th ed.). Pearson Education.</li>
+                <li>Ifrah, G. (2000). The Universal History of Numbers. John Wiley & Sons.</li>
+                <li>Encyclopaedia Britannica. (2024). Positional numeral system. In Encyclopaedia Britannica.</li>
+                <li>Fisher, T. (2021, September 10). What Is Hexadecimal? Lifewire.</li>
+                <li>Agarwal, A., & Lang, J. (2018). Foundations of Analog and Digital Electronic Circuits. Elsevier / Morgan Kaufmann.</li>
+                <li>IEEE Computer Society. (2016). IEEE Standard for Floating-Point Arithmetic (IEEE 754-2016). IEEE Press.</li>
+                <li>Bahrami, A. (2019). Object Oriented Systems Development Using the Unified Modeling Language. McGraw-Hill Education.</li>
+                <li>Tanenbaum, A. S., & Austin, T. (2013). Structured Computer Organization (6th ed.). Pearson Education.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>BSCS - 1</p>
+    </footer>
+
+</body>
+</html>
